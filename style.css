@@ -169,10 +169,12 @@ transform:translateY(-10px)
 .contact{
    padding: 100px 10%;
    text-align: center;
+   background: rgba(255, 255, 255, 0.03);
+   border-radius: 20px;
 }
 .contact h2{
    font-size: 35px;
-   margin: 20px 0;
+   margin-bottom:30px;
 }
 .contact a{
    color: #38bdf8;
@@ -180,8 +182,7 @@ transform:translateY(-10px)
    transition: .3s;
 }
 .contact a:hover{
-   color: #818cf8;
-   text-decoration:underline;
+   color:white;
 }
 .card i{
    font-size: 35px;
@@ -191,4 +192,6 @@ transform:translateY(-10px)
    display: flex;
    align-items: center;
    gap: 10px;
+   font-size: 20px;
+   margin: 15px 0;
 }
