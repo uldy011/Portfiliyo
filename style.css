@@ -37,14 +37,15 @@ nav{
 .menu ul{
     display:flex;
     text-decoration: none;
-    padding-right: 15px;
     list-style: none;
     gap:20px;
+    
 }
 .menu a{
     color: white;
     text-decoration:none;
     transition: .3s;
+    padding-right:40px;
 }
  .menu a:hover{
     color:#38bdf8;
@@ -74,9 +75,11 @@ nav{
     border-radius: 8px;
     cursor: pointer;
     transition: .3s;
+    
  }
  .buttons{
    gap: 20px;
+   
  }
  button:hover{
     transform: scale(1.05);
@@ -88,8 +91,7 @@ nav{
  .project-container{
     display: flex;
     gap: 25px;
-    flex-wrap: wrap;
-   
+    flex-wrap: wrap;    
  }
  .skills-card,
  .project-card{
@@ -114,4 +116,16 @@ nav{
     text-align: center;
     padding: 25px;
     background: #020617;
+ }
+ .about{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   max-width:1200px;
+   min-height: 1200px;
+   padding-left:500px;
+ }
+ .about h2{
+   font-size:35px;
  }
