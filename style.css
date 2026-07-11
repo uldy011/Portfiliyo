@@ -183,3 +183,12 @@ transform:translateY(-10px)
    color: #818cf8;
    text-decoration:underline;
 }
+.card i{
+   font-size: 35px;
+   margin-right: 10px;
+}
+.card p{
+   display: flex;
+   align-items: center;
+   gap: 10px;
+}
